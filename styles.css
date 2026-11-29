@@ -78,14 +78,6 @@ h2 em, h1 em { font-family: var(--serif); font-style: italic; font-weight: 400; 
 .suck path { fill: none; stroke: var(--lime); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 340; stroke-dashoffset: 340; animation: draw 1.2s 0.5s ease forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 .cta { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
-.ph-badge { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 9px 16px 9px 10px; border-radius: 999px; background: var(--lime); color: var(--ink); text-decoration: none; font: 800 17px/1.05 var(--display); box-shadow: 0 5px 0 rgba(0,0,0,0.25); transform: rotate(-1.5deg); transition: transform 0.2s var(--ease); }
-.ph-badge:hover { transform: translateY(-3px) rotate(1deg); }
-.ph-badge svg { width: 32px; height: 32px; flex: none; }
-.ph-badge svg circle { fill: var(--ink); }
-.ph-badge svg path { fill: var(--lime); }
-.ph-badge small { display: block; font: 600 10px var(--sans); letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; }
-.ph-badge b { margin-left: 4px; font-size: 14px; }
-.foot .ph-badge { margin: 0 0 18px; }
 .spinbadge { position: relative; width: 104px; height: 104px; flex: none; }
 .spinbadge svg { width: 100%; height: 100%; animation: rot 12s linear infinite; }
 .spinbadge text { font: 800 9.6px var(--display); letter-spacing: 0.1em; fill: var(--lime); }
@@ -450,3 +442,25 @@ body.doc .nav { position: sticky; top: 0; left: 0; right: 0; border-radius: 0; b
 .guide table.data { border-collapse: collapse; width: 100%; max-width: 640px; margin: 10px 0 18px; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 5px 0 rgba(0,0,0,0.06); }
 .guide table.data th, .guide table.data td { text-align: left; padding: 10px 14px; border-bottom: 1px solid rgba(23,11,46,0.08); font-size: 16px; }
 .guide table.data th { font: 700 14px var(--display); letter-spacing: 0.04em; text-transform: uppercase; background: var(--violet); color: var(--cream); }
+
+/* Follow Faders: Instagram and Facebook (29 Nov 2026) */
+.follow { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; font: 800 18px var(--display); letter-spacing: -0.01em; color: var(--cream); }
+.follow span { margin-right: 4px; }
+.follow .ico, .nav-social .ico { display: grid; place-items: center; border-radius: 50%; text-decoration: none; transition: transform 0.2s var(--ease), background 0.2s; }
+.follow .ico { width: 46px; height: 46px; background: var(--lime); color: var(--ink); box-shadow: 0 4px 0 rgba(0,0,0,0.25); }
+.follow .ico:hover, .nav-social .ico:hover { transform: translateY(-3px) rotate(-8deg); }
+.follow .ico svg { width: 23px; height: 23px; fill: currentColor; }
+.nav-social { display: flex; gap: 6px; }
+.nav-social .ico { width: 40px; height: 40px; color: inherit; background: rgba(255, 243, 227, 0.14); }
+.nav-social .ico svg { width: 20px; height: 20px; fill: currentColor; }
+.follow-big { margin: 34px auto 0; }
+.follow-big p { margin: 0 0 14px; font: 700 18px var(--display); opacity: 0.9; }
+.follow-big div { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.follow-big a { display: inline-flex; align-items: center; gap: 9px; padding: 11px 20px 11px 16px; border-radius: 999px; background: var(--lime); color: var(--ink); text-decoration: none; font: 800 19px var(--display); box-shadow: 0 5px 0 rgba(0,0,0,0.25); transition: transform 0.2s var(--ease); }
+.follow-big a:hover { transform: translateY(-3px) rotate(-1.5deg); }
+.follow-big svg { width: 22px; height: 22px; fill: currentColor; }
+@media (max-width: 1000px) { .nav-social { margin-left: auto; } .nav .btn { margin-left: 0; } }
+@media (max-width: 380px) { .nav-social .ico { width: 34px; height: 34px; } .nav-social .ico svg { width: 17px; height: 17px; } }
+.nav-inner .nav-social { margin-left: 0; }
+.nav-inner .nav-social .ico { width: 36px; height: 36px; }
+.nav-inner .nav-social .ico svg { width: 18px; height: 18px; }
