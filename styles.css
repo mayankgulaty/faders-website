@@ -466,3 +466,23 @@ body.doc .nav { position: sticky; top: 0; left: 0; right: 0; border-radius: 0; b
 .nav-inner .nav-social { margin-left: 0; }
 .nav-inner .nav-social .ico { width: 36px; height: 36px; }
 .nav-inner .nav-social .ico svg { width: 18px; height: 18px; }
+
+/* Every screen (6 Dec 2026): the devices side by side, bottoms aligned. */
+.everywhere { background: var(--ink); color: var(--cream); }
+.devices { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 30px 34px; margin-top: 54px; }
+.device { margin: 0; text-align: center; }
+.device img { display: block; width: auto; margin: 0 auto 16px; background: #000; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+.device figcaption b { display: block; font-size: 19px; }
+.device figcaption span { display: block; font-size: 14px; opacity: 0.7; margin-top: 2px; }
+.d-phone img { height: 360px; border: 6px solid #000; border-radius: 34px; }
+.d-ipad img { height: 360px; border: 9px solid #000; border-radius: 22px; }
+.d-mac img { height: 300px; border-radius: 12px; }
+.d-tv img { height: 190px; border: 8px solid #111; border-radius: 6px; }
+.d-watch img { height: 150px; border: 9px solid #000; border-radius: 40px; }
+.alsochips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 40px; }
+.alsochips span { padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.08); font-size: 15px; }
+@media (max-width: 760px) {
+  .d-phone img, .d-ipad img { height: 260px; }
+  .d-mac { width: 100%; } .d-mac img { width: 100%; height: auto; }
+  .d-tv img { height: 150px; }
+}
