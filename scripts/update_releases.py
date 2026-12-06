@@ -36,7 +36,9 @@ def bullets(notes: str) -> list[str]:
         match = re.match(r"^([A-Z0-9][A-Z0-9 ,'’&/+.-]{2,}):\s*(.+)$", line)
         if match:
             text = match.group(2).strip()
-            text = text[0].upper() + text[1:]
+            # Capitalise the first letter, but leave names like iHeart, iPhone and macOS alone.
+            if not (text[0].islower() and text[1:2].isupper()):
+                text = text[0].upper() + text[1:]
             items.append(f"<li><b>{html.escape(sentence_case(match.group(1)), quote=False)}.</b> {html.escape(text, quote=False)}</li>")
         else:
             items.append(f"<li>{html.escape(line, quote=False)}</li>")
@@ -72,8 +74,20 @@ def main() -> int:
     day = f"{released.day} {released.strftime('%B %Y')}"
     article = (f'    <article class="release" id="{anchor}">\n      <h2>{version} <small>{day}</small></h2>\n      <ul>\n'
                + "".join(f"        {item}\n" for item in items) + "      </ul>\n    </article>\n\n")
-    first = page.index('    <article class="release"')
-    open(PAGE, "w", encoding="utf-8").write(page[:first] + article + page[first:])
+    # Newest first, by date: Apple TV and Mac releases are added by hand and can be newer than
+    # this one, so it goes before the first entry that's older (or as old), not simply at the top.
+    position = None
+    for match in re.finditer(r'    <article class="release"[^>]*>\s*<h2>[^<]*<small>([^<]+)</small>', page):
+        try:
+            listed = datetime.datetime.strptime(match.group(1).strip(), "%d %B %Y").date()
+        except ValueError:
+            continue
+        if listed <= released:
+            position = match.start()
+            break
+    if position is None:
+        position = page.index('    <article class="release"')
+    open(PAGE, "w", encoding="utf-8").write(page[:position] + article + page[position:])
     print(f"added {version} ({day})")
     return 0
 
