@@ -78,7 +78,7 @@ GUIDES = [
     "body": """
 <p>Commercial radio pays for itself with ads, and that’s fair: they keep the station on air. But nobody tunes in for ten minutes of them. Here are honest ways to hear more music.</p>
 <h2>1. Listener-supported stations</h2>
-<p>Some of the best radio in the world has no ads at all, because listeners fund it: SomaFM, Radio Paradise and many community stations. In Faders these are the <b>Moods</b>: Focus, Chill, Sleep, Jazz Café, Energy and Retro, hand-picked and ad-free. If you enjoy one, consider supporting it directly.</p>
+<p>Some of the best radio in the world has no ads at all, because listeners fund it: SomaFM, Radio Paradise and many community stations. In Faders these are the <b>Moods</b>: Focus, Code, Chill, Sleep, Jazz Café, Energy and Retro, hand-picked and ad-free. If you enjoy one, consider supporting it directly.</p>
 <h2>2. Public broadcasters</h2>
 <p>Many public broadcasters carry few or no ads on their radio stations. Browse by country in <a href="/radio/">our station directory</a>.</p>
 <h2>3. Change the channel, automatically</h2>
