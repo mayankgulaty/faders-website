@@ -34,8 +34,34 @@
     <p class="eyebrow">What’s new</p>
     <h1>Every update, newest first.</h1>
     <p>Faders is made by one person in Ireland and updated every week or two. Here’s everything that changed, in the words of the App Store notes. <a href="https://apps.apple.com/app/id6825091695">Get the latest on the App Store</a>.</p>
+    <div class="platforms" role="group" aria-label="Show updates for" hidden>
+      <button type="button" data-show="all" aria-pressed="true">All</button>
+      <button type="button" data-show="iphone" aria-pressed="false">iPhone, iPad &amp; Watch</button>
+      <button type="button" data-show="mac" aria-pressed="false">Mac</button>
+      <button type="button" data-show="tv" aria-pressed="false">Apple TV</button>
+    </div>
 
-    <article class="release" id="mac-1-1">
+    <article class="release" id="mac-1-2" data-platform="mac">
+      <h2>Mac 1.2 <small>9 December 2026</small></h2>
+      <ul>
+        <li><b>Save to Apple Music.</b> + adds songs to your Radio Finds playlist or Favorite Songs, as on iPhone (Settings › Listening › Save Songs To). For songs you saved earlier, right-click › Add to Apple Music.</li>
+        <li><b>Lighter on your Mac.</b> Faders uses much less CPU and battery, and nothing at all while its window is hidden.</li>
+        <li><b>Instant search.</b> Results appear as you type.</li>
+        <li><b>Settings that follow you.</b> Save Songs To, breaks, Not for Me and your per-station choices stay the same on iPhone, iPad and Mac.</li>
+        <li><b>Mini Player.</b> Remembers its place on each display, and goes back to a monitor when you plug it in again.</li>
+      </ul>
+    </article>
+
+    <article class="release" id="tv-1-2" data-platform="tv">
+      <h2>Apple TV 1.2 <small>9 December 2026</small></h2>
+      <ul>
+        <li><b>Code.</b> A new mood of long, instrumental sets for working, with the Hi-Fi streams marked.</li>
+        <li><b>Faster dial.</b> What’s on each station loads with far less data.</li>
+        <li><b>Fixes.</b> Song titles from stations that pack several details into one line.</li>
+      </ul>
+    </article>
+
+    <article class="release" id="mac-1-1" data-platform="mac">
       <h2>Mac 1.1 <small>8 December 2026</small></h2>
       <ul>
         <li><b>Fixes from Mac listeners.</b> The volume slider holds when you change station, and pausing for calls and meetings notices any app on any microphone, including AirPods or a USB mic picked in Zoom or Meet.</li>
@@ -45,7 +71,7 @@
       </ul>
     </article>
 
-    <article class="release" id="mac-1-0">
+    <article class="release" id="mac-1-0" data-platform="mac">
       <h2>Mac 1.0 <small>6 December 2026</small></h2>
       <ul>
         <li><b>Faders on the Mac.</b> 50,000+ live stations on your desktop, with the player in the toolbar and your stations from iPhone through iCloud.</li>
@@ -56,7 +82,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-8">
+    <article class="release" id="v1-8" data-platform="iphone">
       <h2>1.8 <small>3 December 2026</small></h2>
       <ul>
         <li><b>Edge to edge.</b> A new look for the player. The album art fills the screen and melts into its own colours, on iPhone and iPad. Prefer the framed look? Classic is in Settings › Player.</li>
@@ -70,7 +96,7 @@
       </ul>
     </article>
 
-    <article class="release" id="tv-1-1">
+    <article class="release" id="tv-1-1" data-platform="tv">
       <h2>Apple TV 1.1 <small>3 December 2026</small></h2>
       <ul>
         <li><b>Edge to Edge.</b> A new scene, and the new default: the song's cover fills the left of the screen and melts into its own colours, with the song in large type beside it and the next station below. Free for everyone.</li>
@@ -78,7 +104,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-7">
+    <article class="release" id="v1-7" data-platform="iphone">
       <h2>1.7 <small>25 November 2026</small></h2>
       <ul>
         <li><b>Hear breaks coming.</b> With Change Station on, Faders now plays about 30 seconds behind live, so it notices a break before you reach it and changes station right as it starts.</li>
@@ -90,7 +116,7 @@
       </ul>
     </article>
 
-    <article class="release" id="tv-1-0">
+    <article class="release" id="tv-1-0" data-platform="tv">
       <h2>Apple TV 1.0 <small>20 November 2026</small></h2>
       <ul>
         <li><b>Faders on Apple TV.</b> The same 50,000+ live stations on the big screen, with the song on each of your stations on the dial.</li>
@@ -101,7 +127,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-6">
+    <article class="release" id="v1-6" data-platform="iphone">
       <h2>1.6 <small>19 November 2026</small></h2>
       <ul>
         <li><b>Breaks you can see.</b> The player now shows what Faders is hearing: music, not sure yet, or a likely break. Missed one? Tap It's a Break.</li>
@@ -111,7 +137,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-5-2">
+    <article class="release" id="v1-5-2" data-platform="iphone">
       <h2>1.5.2 <small>17 November 2026</small></h2>
       <ul>
         <li><b>Save any song.</b> The + now stays in the player on every station. With no song showing, tap it and Faders names the song first, then saves it.</li>
@@ -120,7 +146,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-5-1">
+    <article class="release" id="v1-5-1" data-platform="iphone">
       <h2>1.5.1 <small>16 November 2026</small></h2>
       <ul>
         <li><b>Christmas Radio, better.</b> From 20 November the Christmas shelf on Listen leads with hand-picked festive stations from around the world, each with its own logo, and shows only stations that are on air right now.</li>
@@ -129,7 +155,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-5">
+    <article class="release" id="v1-5" data-platform="iphone">
       <h2>1.5 <small>16 November 2026</small></h2>
       <ul>
         <li><b>Breaks, rebuilt.</b> In Settings › Breaks choose Stay, Change Station or Music Only (which also changes station when the presenter talks for a while), and pick a different choice for any station. Break checks now keep working with your phone locked, Faders comes back only once your station’s music has really returned, and “It wasn’t a break” teaches it your station.</li>
@@ -141,7 +167,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-4">
+    <article class="release" id="v1-4" data-platform="iphone">
       <h2>1.4 <small>12 November 2026</small></h2>
       <ul>
         <li><b>Your Apple Music.</b> Connect your library in Settings and play your albums, playlists and songs in Faders. Album pages take their cover’s colours.</li>
@@ -155,7 +181,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-3-1">
+    <article class="release" id="v1-3-1" data-platform="iphone">
       <h2>1.3.1 <small>November 2026</small></h2>
       <ul>
         <li><b>Songs on your stations.</b> More of your favourites show the song that’s on, in Listen and in Library, and a song leaves the card when it ends.</li>
@@ -163,7 +189,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-3">
+    <article class="release" id="v1-3" data-platform="iphone">
       <h2>1.3 <small>November 2026</small></h2>
       <ul>
         <li><b>Skins.</b> Play the radio on a Turntable, a Cassette deck or a Mixing Desk, part of Faders Plus. Change station and the record changes, the tape reels spin up and slow down, and the desk’s meters follow the music.</li>
@@ -174,7 +200,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-2">
+    <article class="release" id="v1-2" data-platform="iphone">
       <h2>1.2 <small>November 2026</small></h2>
       <ul>
         <li><b>Steadier streams.</b> Many stations that used to stutter or repeat a few seconds now play smoothly, and a dropped connection picks up where it left off.</li>
@@ -186,7 +212,7 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-1">
+    <article class="release" id="v1-1" data-platform="iphone">
       <h2>1.1 <small>October 2026</small></h2>
       <ul>
         <li><b>Your own music.</b> Connect your Jellyfin server (or Plex) and play your library like radio, with a new Music tab to browse it.</li>
@@ -196,17 +222,19 @@
       </ul>
     </article>
 
-    <article class="release" id="v1-0-1">
+    <article class="release" id="v1-0-1" data-platform="iphone">
       <h2>1.0.1 <small>October 2026</small></h2>
       <ul><li>An optional tip jar under Faders Plus, for anyone who’d like to support development. Tips unlock nothing; everything else stays the same.</li></ul>
     </article>
 
-    <article class="release" id="v1-0">
+    <article class="release" id="v1-0" data-platform="iphone">
       <h2>1.0 <small>October 2026</small></h2>
       <ul><li>Faders arrives: tens of thousands of live stations, song names, ad-free moods, CarPlay, Apple Watch, widgets and Siri.</li></ul>
     </article>
+    <p class="platforms-empty" hidden>No updates for this one yet.</p>
   </main>
   <footer class="footer"><div class="footer-inner"><div class="follow"><span>Follow Faders</span><a class="ico" href="https://www.instagram.com/fadersapp/" rel="me noopener" aria-label="Faders on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 1h10a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6Zm0 2.2A3.8 3.8 0 0 0 3.2 7v10A3.8 3.8 0 0 0 7 20.8h10a3.8 3.8 0 0 0 3.8-3.8V7A3.8 3.8 0 0 0 17 3.2Zm5 3.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6Zm5.8-3.9a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z"/></svg></a><a class="ico" href="https://www.facebook.com/fadersapp" rel="me noopener" aria-label="Faders on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 23.92A12 12 0 1 0 9.6 23.76V15.6H7v-3.2h2.6V10c0-3.4 1.8-5.5 5.2-5.5.8 0 1.5.1 2 .2v2.9h-1.4c-1.4 0-2 .7-2 2v2.8h3.2l-.5 3.2h-2.7Z"/></svg></a></div><nav aria-label="Footer"><a href="/">Faders</a><a href="/radio/">Stations</a><a href="/press">Press</a><a href="/support">Support</a><a href="/privacy">Privacy</a></nav><p>© 2026 Mayank Gulaty, Ireland.</p></div></footer>
   <script src="/assets/campaign.js" defer></script>
+  <script src="/assets/updates.js" defer></script>
 </body>
 </html>

@@ -1,7 +1,9 @@
 """Adds the App Store's current Faders release to updates.html when it isn't there yet.
 
 Reads Apple's public lookup (version, release date and What's New), so a new version shows on
-faders.app/updates on its own; run by .github/workflows/releases.yml every few hours.
+faders.app/updates on its own; run by .github/workflows/releases.yml every few hours. The lookup only
+sees the iOS app (iPhone, iPad, Watch), so its entries say data-platform="iphone"; Mac ("mac-…") and
+Apple TV ("tv-…") entries are added by hand with data-platform="mac" / "tv", for the page's filter.
 What's New lines look like "TITLE: text"; each becomes a bullet with the title in sentence case.
 """
 import datetime
@@ -72,7 +74,7 @@ def main() -> int:
         print(f"{version} has no notes; skipped")
         return 0
     day = f"{released.day} {released.strftime('%B %Y')}"
-    article = (f'    <article class="release" id="{anchor}">\n      <h2>{version} <small>{day}</small></h2>\n      <ul>\n'
+    article = (f'    <article class="release" id="{anchor}" data-platform="iphone">\n      <h2>{version} <small>{day}</small></h2>\n      <ul>\n'
                + "".join(f"        {item}\n" for item in items) + "      </ul>\n    </article>\n\n")
     # Newest first, by date: Apple TV and Mac releases are added by hand and can be newer than
     # this one, so it goes before the first entry that's older (or as old), not simply at the top.

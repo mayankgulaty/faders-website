@@ -492,3 +492,11 @@ body.doc .nav { position: sticky; top: 0; left: 0; right: 0; border-radius: 0; b
 .platforms:hover { opacity: 1; }
 .platforms span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .platforms svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Updates page: platform filter (9 Dec 2026). */
+.platforms { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 0; }
+.platforms[hidden] { display: none; }
+.platforms button { padding: 9px 16px; border-radius: 999px; border: 2px solid var(--ink); font: 700 15px var(--display); transition: transform 0.2s var(--ease), background 0.2s; }
+.platforms button:hover { transform: rotate(-2deg) scale(1.04); }
+.platforms button[aria-pressed="true"] { background: var(--ink); color: var(--cream); }
+.release[hidden], .platforms-empty[hidden] { display: none; }
