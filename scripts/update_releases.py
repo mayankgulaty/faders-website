@@ -3,7 +3,7 @@
 Reads Apple's public lookup (version, release date and What's New), so a new version shows on
 faders.app/updates on its own; run by .github/workflows/releases.yml every few hours. The lookup only
 sees the iOS app (iPhone, iPad, Watch), so its entries say data-platform="iphone"; Mac ("mac-…") and
-Apple TV ("tv-…") entries are added by hand with data-platform="mac" / "tv", for the page's filter.
+Apple TV ("tv-…") and Apple Vision Pro ("vision-…") entries are added by hand with data-platform="mac" / "tv" / "vision", for the page's filter.
 What's New lines look like "TITLE: text"; each becomes a bullet with the title in sentence case.
 """
 import datetime

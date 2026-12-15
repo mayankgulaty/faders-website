@@ -1,4 +1,4 @@
-// Updates page: show one platform's history (iPhone & iPad, Mac or Apple TV), or all of them.
+// Updates page: show one platform's history (iPhone & iPad, Mac, Apple TV or Apple Vision Pro), or all of them.
 // Each release says its platform in data-platform; faders.app/updates?platform=mac links straight to one.
 "use strict";
 (() => {
