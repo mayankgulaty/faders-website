@@ -508,6 +508,6 @@ $$(".block h2, .block .lede, .card, .ticket, .receipt, .globe-card, .timeline, .
 
 // The Duo film and the Apple TV teaser play while on screen (not with Reduce Motion).
 $$(".duo video, .tvscreen video").forEach((film) => new IntersectionObserver(([e]) => { if (e.isIntersecting && !reduceMotion) film.play().catch(() => {}); else film.pause(); }, { threshold: 0.3 }).observe(film));
-if (new Date() >= PLUS_PRICE_RISES) { $("#plusPrice").textContent = "€9.99"; $("#plusNote").textContent = "One payment. No subscription, ever."; }
+if (new Date() >= PLUS_PRICE_RISES) { $("#plusPrice").textContent = "€9.99"; $("#plusNote").textContent = "Try it free for 7 days. Then one payment, no subscription, ever."; }
 
 buildScale();
