@@ -17,7 +17,7 @@ import urllib.request
 APP_ID = "6825091695"
 PAGE = "updates.html"
 # Names that keep their own capitals when a title is put in sentence case.
-NAMES = ["AirPlay", "CarPlay", "iPhone", "iPad", "Apple Music", "Apple TV", "Apple Watch", "Faders Plus", "Faders",
+NAMES = ["AirPlay", "CarPlay", "iPhone", "iPad", "Apple Music", "Apple TV", "Apple Watch", "Faders Plus", "Plus", "Music Quiz", "Faders",
          "Faders Picks", "Lock Screen", "Dynamic Island", "Siri", "Shortcuts", "Jellyfin", "Plex", "Last.fm", "Duo", "Hi-Fi", "FLAC",
          "Opus", "Shazam", "Spotify", "Insights", "Christmas", "CarPlay"]
 
